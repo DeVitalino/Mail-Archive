@@ -1,9 +1,9 @@
 package com.devitalino.mail_archive.service;
 
-import com.mail_archive.api.domain.entity.EmailAttachment;
-import com.mail_archive.api.repository.EmailAttachmentRepository;
-import com.mail_archive.api.specification.AttachmentSpecifications;
-import com.mail_archive.api.storage.FileStorageService;
+import com.mailarchive.api.domain.entity.EmailAttachment;
+import com.mailarchive.api.repository.EmailAttachmentRepository;
+import com.mailarchive.api.specification.AttachmentSpecifications;
+import com.mailarchive.api.storage.FileStorageService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.apache.tika.Tika;

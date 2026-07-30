@@ -1,13 +1,13 @@
-package com.devitalino.mail_archive.service;
+package com.devitalino.mailarchive.service;
 
-import com.mail_archive.api.domain.entity.EmailAttachment;
-import com.mail_archive.api.domain.entity.User;
-import com.mail_archive.api.domain.enums.DownloadStatus;
-import com.mail_archive.api.dto.request.UpdateMetadataRequest;
-import com.mail_archive.api.exception.ResourceNotFoundException;
-import com.mail_archive.api.gmail.GmailMessageService;
-import com.mail_archive.api.repository.EmailAttachmentRepository;
-import com.mail_archive.api.storage.FileStorageService;
+import com.mailarchive.api.domain.entity.EmailAttachment;
+import com.mailarchive.api.domain.entity.User;
+import com.mailarchive.api.domain.enums.DownloadStatus;
+import com.mailarchive.api.dto.request.UpdateMetadataRequest;
+import com.mailarchive.api.exception.ResourceNotFoundException;
+import com.mailarchive.api.gmail.GmailMessageService;
+import com.mailarchive.api.repository.EmailAttachmentRepository;
+import com.mailarchive.api.storage.FileStorageService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
