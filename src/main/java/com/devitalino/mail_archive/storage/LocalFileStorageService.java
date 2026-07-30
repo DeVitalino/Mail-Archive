@@ -1,7 +1,7 @@
-package com.devitalino.mail_archive.storage;
+package com.devitalino.mailarchive.storage;
 
-import com.mail_archive.api.config.StorageProperties;
-import com.mail_archive.api.exception.StorageException;
+import com.mailarchive.api.config.StorageProperties;
+import com.mailarchive.api.exception.StorageException;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;

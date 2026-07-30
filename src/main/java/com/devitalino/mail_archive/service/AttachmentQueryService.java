@@ -9,7 +9,7 @@ import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 
-import static com.mail_archive.api.specification.AttachmentSpecifications.*;
+import static com.mailarchive.api.specification.AttachmentSpecifications.*;
 
 
 @Service

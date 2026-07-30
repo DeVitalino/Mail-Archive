@@ -1,10 +1,10 @@
 package com.devitalino.mail_archive.service;
 
-import com.mail_archive.api.config.StorageProperties;
-import com.mail_archive.api.domain.entity.EmailAttachment;
-import com.mail_archive.api.domain.enums.DuplicateStrategy;
-import com.mail_archive.api.repository.EmailAttachmentRepository;
-import com.mail_archive.api.storage.HashService;
+import com.mailarchive.api.config.StorageProperties;
+import com.mailarchive.api.domain.entity.EmailAttachment;
+import com.mailarchive.api.domain.enums.DuplicateStrategy;
+import com.mailarchive.api.repository.EmailAttachmentRepository;
+import com.mailarchive.api.storage.HashService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

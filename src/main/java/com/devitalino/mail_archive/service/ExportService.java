@@ -1,9 +1,9 @@
 package com.devitalino.mail_archive.service;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.mail_archive.api.domain.entity.EmailAttachment;
-import com.mail_archive.api.repository.EmailAttachmentRepository;
-import com.mail_archive.api.specification.AttachmentSpecifications;
+import com.mailarchive.api.domain.entity.EmailAttachment;
+import com.mailarchive.api.repository.EmailAttachmentRepository;
+import com.mailarchive.api.specification.AttachmentSpecifications;
 import lombok.RequiredArgsConstructor;
 import org.apache.commons.csv.CSVFormat;
 import org.apache.commons.csv.CSVPrinter;

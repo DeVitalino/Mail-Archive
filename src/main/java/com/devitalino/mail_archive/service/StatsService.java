@@ -1,13 +1,13 @@
-package com.devitalino.mail_archive.service;
+package com.devitalino.mailarchive.service;
 
-import com.mail_archive.api.domain.entity.EmailAttachment;
-import com.mail_archive.api.domain.enums.DownloadStatus;
-import com.mail_archive.api.dto.response.MonthlyCountResponse;
-import com.mail_archive.api.dto.response.SenderCountResponse;
-import com.mail_archive.api.dto.response.StatsOverviewResponse;
-import com.mail_archive.api.dto.response.TypeCountResponse;
-import com.mail_archive.api.repository.EmailAttachmentRepository;
-import com.mail_archive.api.specification.AttachmentSpecifications;
+import com.mailarchive.api.domain.entity.EmailAttachment;
+import com.mailarchive.api.domain.enums.DownloadStatus;
+import com.mailarchive.api.dto.response.MonthlyCountResponse;
+import com.mailarchive.api.dto.response.SenderCountResponse;
+import com.mailarchive.api.dto.response.StatsOverviewResponse;
+import com.mailarchive.api.dto.response.TypeCountResponse;
+import com.mailarchive.api.repository.EmailAttachmentRepository;
+import com.mailarchive.api.specification.AttachmentSpecifications;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

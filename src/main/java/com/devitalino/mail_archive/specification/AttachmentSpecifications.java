@@ -1,7 +1,7 @@
-package com.devitalino.mail_archive.specification;
+package com.devitalino.mailarchive.specification;
 
-import com.mail_archive.api.domain.entity.EmailAttachment;
-import com.mail_archive.api.domain.enums.DownloadStatus;
+import com.mailarchive.api.domain.entity.EmailAttachment;
+import com.mailarchive.api.domain.enums.DownloadStatus;
 import org.springframework.data.jpa.domain.Specification;
 import org.springframework.util.StringUtils;
 
